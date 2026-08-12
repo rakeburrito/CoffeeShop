@@ -22,3 +22,24 @@ a {
     text-decoration: none;
     color: #8b4513;
 }
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.site-header .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+    align-items: center;
+
+}
+
+.site-header {
+    padding: 1rem 0; /*tamaño proporcional*/
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
